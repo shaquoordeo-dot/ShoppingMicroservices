@@ -1,0 +1,117 @@
+2026-12-14 09:59:34.437 +05:30 [INF] CategoryService is starting...
+2026-12-14 09:59:34.561 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 09:59:35.067 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 09:59:35.185 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 09:59:35.466 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 09:59:35.489 +05:30 [INF] Hosting environment: Development
+2026-12-14 09:59:35.519 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 09:59:36.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 09:59:36.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 09:59:36.478 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 140.471ms
+2026-12-14 09:59:36.653 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 315.6772ms
+2026-12-14 09:59:36.957 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 09:59:37.330 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 372.9853ms
+2026-12-14 10:07:21.363 +05:30 [INF] CategoryService is starting...
+2026-12-14 10:07:21.535 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:07:21.928 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 10:07:21.965 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 10:07:22.150 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:07:22.172 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:07:22.176 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 10:07:23.441 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 10:07:23.441 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 10:07:23.532 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 93.3031ms
+2026-12-14 10:07:23.681 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 244.3301ms
+2026-12-14 10:07:23.839 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 10:07:24.151 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 312.3508ms
+2026-12-14 10:10:31.393 +05:30 [INF] CategoryService is starting...
+2026-12-14 10:10:31.549 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:10:31.933 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 10:10:31.954 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 10:10:32.156 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:10:32.157 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:10:32.159 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 10:10:33.583 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 10:10:33.583 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 10:10:33.660 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 79.184ms
+2026-12-14 10:10:33.727 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 148.8033ms
+2026-12-14 10:10:33.864 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 10:10:34.083 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 218.5744ms
+2026-12-14 10:13:23.235 +05:30 [INF] CategoryService is starting...
+2026-12-14 10:13:23.413 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:13:23.843 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 10:13:23.865 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 10:13:24.080 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:13:24.082 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:13:24.083 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 10:13:25.655 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 10:13:25.655 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 10:13:25.750 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 95.9024ms
+2026-12-14 10:13:25.912 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 262.0646ms
+2026-12-14 10:13:26.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 10:13:26.601 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 261.0666ms
+2026-12-14 11:14:59.300 +05:30 [INF] CategoryService is starting...
+2026-12-14 11:14:59.489 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:14:59.938 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 11:14:59.958 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 11:15:00.256 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:15:00.263 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:15:00.266 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 11:15:01.495 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 11:15:01.495 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 11:15:01.752 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 258.0725ms
+2026-12-14 11:15:01.752 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 260.794ms
+2026-12-14 11:15:01.939 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 11:15:02.225 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 285.4057ms
+2026-12-14 11:33:09.210 +05:30 [INF] CategoryService is starting...
+2026-12-14 11:33:09.390 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:33:09.834 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 11:33:09.841 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 11:33:10.058 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:33:10.132 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:33:10.173 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 11:33:11.467 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 11:33:11.472 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 11:33:11.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 100.8019ms
+2026-12-14 11:33:11.750 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 286.0653ms
+2026-12-14 11:33:11.829 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 11:33:12.190 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 361.129ms
+2026-12-14 11:36:38.936 +05:30 [INF] CategoryService is starting...
+2026-12-14 11:36:39.148 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:36:39.586 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 11:36:39.588 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 11:36:39.805 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:36:39.807 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:36:39.809 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 11:36:40.688 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 11:36:40.688 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 11:36:40.812 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 126.3828ms
+2026-12-14 11:36:40.903 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 218.817ms
+2026-12-14 11:36:41.619 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 11:36:41.887 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 267.9337ms
+2026-12-14 11:47:48.723 +05:30 [INF] CategoryService is starting...
+2026-12-14 11:47:48.880 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:47:49.305 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 11:47:49.308 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 11:47:49.532 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:47:49.534 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:47:49.536 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 11:47:50.795 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 11:47:50.801 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 11:47:50.977 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 173.1221ms
+2026-12-14 11:47:51.112 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 320.9632ms
+2026-12-14 11:47:51.446 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 11:47:51.697 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 251.0962ms
+2026-12-14 12:40:19.821 +05:30 [INF] CategoryService is starting...
+2026-12-14 12:40:20.061 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 12:40:20.546 +05:30 [INF] Now listening on: https://localhost:7224
+2026-12-14 12:40:20.555 +05:30 [INF] Now listening on: http://localhost:5224
+2026-12-14 12:40:20.765 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 12:40:20.777 +05:30 [INF] Hosting environment: Development
+2026-12-14 12:40:20.786 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\CategoryService
+2026-12-14 12:40:21.712 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2026-12-14 12:40:21.712 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 12:40:21.781 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 68.3477ms
+2026-12-14 12:40:21.893 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 184.5199ms
+2026-12-14 12:40:21.984 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2026-12-14 12:40:22.247 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 262.9269ms

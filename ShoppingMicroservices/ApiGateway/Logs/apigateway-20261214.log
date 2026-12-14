@@ -1,0 +1,155 @@
+2026-12-14 09:59:32.945 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 09:59:33.098 +05:30 [INF] Loading proxy data from config.
+2026-12-14 09:59:33.250 +05:30 [INF] API Gateway is starting...
+2026-12-14 09:59:33.812 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 09:59:33.835 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 09:59:33.845 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 09:59:33.922 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 09:59:33.924 +05:30 [INF] Hosting environment: Development
+2026-12-14 09:59:33.925 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 09:59:35.349 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 09:59:37.997 +05:30 [INF] HTTP GET / responded 404 in 1.3770 ms
+2026-12-14 09:59:38.015 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 2668.7939ms
+2026-12-14 09:59:38.032 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 10:07:21.435 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:07:21.591 +05:30 [INF] Loading proxy data from config.
+2026-12-14 10:07:21.729 +05:30 [INF] API Gateway is starting...
+2026-12-14 10:07:22.088 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 10:07:22.091 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 10:07:22.100 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 10:07:22.198 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:07:22.200 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:07:22.201 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 10:07:23.212 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 10:07:23.850 +05:30 [INF] HTTP GET / responded 404 in 2.0237 ms
+2026-12-14 10:07:23.884 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 679.2259ms
+2026-12-14 10:07:23.913 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 10:10:31.272 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:10:31.434 +05:30 [INF] Loading proxy data from config.
+2026-12-14 10:10:31.571 +05:30 [INF] API Gateway is starting...
+2026-12-14 10:10:31.931 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 10:10:31.954 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 10:10:31.966 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 10:10:32.038 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:10:32.041 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:10:32.043 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 10:10:33.336 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 10:10:33.744 +05:30 [INF] HTTP GET / responded 404 in 0.9072 ms
+2026-12-14 10:10:33.770 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 436.399ms
+2026-12-14 10:10:33.787 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 10:13:23.209 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 10:13:23.388 +05:30 [INF] Loading proxy data from config.
+2026-12-14 10:13:23.518 +05:30 [INF] API Gateway is starting...
+2026-12-14 10:13:23.940 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 10:13:23.953 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 10:13:23.962 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 10:13:24.038 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 10:13:24.040 +05:30 [INF] Hosting environment: Development
+2026-12-14 10:13:24.042 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 10:13:25.630 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 10:13:26.174 +05:30 [INF] HTTP GET / responded 404 in 1.8644 ms
+2026-12-14 10:13:26.207 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 579.7453ms
+2026-12-14 10:13:26.232 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 11:14:59.288 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:14:59.462 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:14:59.619 +05:30 [INF] API Gateway is starting...
+2026-12-14 11:15:00.055 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 11:15:00.059 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 11:15:00.095 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 11:15:00.189 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:15:00.218 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:15:00.220 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 11:15:01.344 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 11:15:01.957 +05:30 [INF] HTTP GET / responded 404 in 1.2926 ms
+2026-12-14 11:15:01.991 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 650.7959ms
+2026-12-14 11:15:02.040 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 11:26:25.725 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/order - null null
+2026-12-14 11:26:25.778 +05:30 [INF] HTTP GET /api/order responded 404 in 24.3403 ms
+2026-12-14 11:26:25.790 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/order - 404 0 null 65.2612ms
+2026-12-14 11:26:25.796 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/api/order, Response status code: 404
+2026-12-14 11:26:51.536 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/order - null null
+2026-12-14 11:26:51.555 +05:30 [INF] HTTP GET /api/order responded 404 in 0.0213 ms
+2026-12-14 11:26:51.560 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/order - 404 0 null 24.4671ms
+2026-12-14 11:26:51.565 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/api/order, Response status code: 404
+2026-12-14 11:32:49.229 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:32:49.506 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:32:49.774 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:32:50.038 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:32:50.305 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:33:09.206 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:33:09.381 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:33:09.501 +05:30 [INF] API Gateway is starting...
+2026-12-14 11:33:09.892 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 11:33:09.907 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 11:33:09.919 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 11:33:10.016 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:33:10.088 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:33:10.089 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 11:33:10.986 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 11:33:11.908 +05:30 [INF] HTTP GET / responded 404 in 2.1154 ms
+2026-12-14 11:33:11.952 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 968.5173ms
+2026-12-14 11:33:12.016 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 11:33:40.171 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/order - null null
+2026-12-14 11:33:40.183 +05:30 [INF] HTTP GET /api/order responded 404 in 0.0540 ms
+2026-12-14 11:33:40.201 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/order - 404 0 null 30.316ms
+2026-12-14 11:33:40.206 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/api/order, Response status code: 404
+2026-12-14 11:36:30.087 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:36:30.354 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:36:38.877 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:36:39.074 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:36:39.221 +05:30 [INF] API Gateway is starting...
+2026-12-14 11:36:39.624 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 11:36:39.631 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 11:36:39.647 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 11:36:39.730 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:36:39.732 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:36:39.735 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 11:36:41.296 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 11:36:41.849 +05:30 [INF] HTTP GET / responded 404 in 1.9833 ms
+2026-12-14 11:36:41.884 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 598.6767ms
+2026-12-14 11:36:41.929 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 11:36:56.027 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/order - null null
+2026-12-14 11:36:56.114 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-14 11:36:56.120 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-14 11:36:56.122 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/order - 401 0 null 95.1636ms
+2026-12-14 11:47:48.333 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 11:47:48.535 +05:30 [INF] Loading proxy data from config.
+2026-12-14 11:47:48.665 +05:30 [INF] API Gateway is starting...
+2026-12-14 11:47:49.038 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 11:47:49.053 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 11:47:49.067 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 11:47:49.140 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 11:47:49.144 +05:30 [INF] Hosting environment: Development
+2026-12-14 11:47:49.145 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 11:47:49.822 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 11:47:50.615 +05:30 [INF] HTTP GET / responded 404 in 1.6206 ms
+2026-12-14 11:47:50.681 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 860.5688ms
+2026-12-14 11:47:50.708 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 12:40:17.238 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 12:40:17.427 +05:30 [INF] Loading proxy data from config.
+2026-12-14 12:40:17.570 +05:30 [INF] API Gateway is starting...
+2026-12-14 12:40:18.347 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-14 12:40:18.350 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-14 12:40:18.367 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-14 12:40:18.444 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 12:40:18.446 +05:30 [INF] Hosting environment: Development
+2026-12-14 12:40:18.447 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-14 12:40:19.661 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-14 12:40:22.594 +05:30 [INF] HTTP GET / responded 404 in 1.3526 ms
+2026-12-14 12:40:22.616 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 2957.6794ms
+2026-12-14 12:40:22.634 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-14 12:40:29.619 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger - null null
+2026-12-14 12:40:29.629 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger - 301 0 null 9.5511ms
+2026-12-14 12:40:29.686 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-14 12:40:29.698 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 11.7181ms
+2026-12-14 12:40:29.702 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/_vs/browserLink - null null
+2026-12-14 12:40:29.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.7589ms
+2026-12-14 12:40:30.229 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - null null
+2026-12-14 12:40:30.239 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.6513ms
+2026-12-14 12:40:40.564 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - null null
+2026-12-14 12:40:40.575 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.1396ms
+2026-12-14 12:40:40.621 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/favicon.ico - null null
+2026-12-14 12:40:40.626 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 0.0468 ms
+2026-12-14 12:40:40.629 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/favicon.ico - 404 0 null 7.6395ms
+2026-12-14 12:40:40.633 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/favicon.ico, Response status code: 404

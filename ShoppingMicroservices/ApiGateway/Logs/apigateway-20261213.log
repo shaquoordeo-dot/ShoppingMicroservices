@@ -1,0 +1,251 @@
+2026-12-13 18:06:17.472 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:06:17.679 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:06:17.882 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:06:18.344 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:06:18.348 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:06:18.359 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:06:18.430 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:06:18.433 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:06:18.435 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:13:00.320 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:13:00.534 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:13:00.648 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:13:01.029 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:13:01.032 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:13:01.040 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:13:01.104 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:13:01.107 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:13:01.109 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:21:27.674 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:21:27.820 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:21:27.914 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:21:28.255 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:21:28.257 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:21:28.265 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:21:28.322 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:21:28.324 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:21:28.325 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:33:33.031 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:33:33.154 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:33:33.254 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:33:33.522 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:33:33.525 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:33:33.533 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:33:33.597 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:33:33.599 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:33:33.600 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:34:07.562 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:34:09.049 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:34:09.054 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:34:09.060 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 1499.2353ms
+2026-12-13 18:34:15.318 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:34:15.348 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:34:15.350 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:34:15.351 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 33.0343ms
+2026-12-13 18:34:16.254 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:34:16.263 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:34:16.265 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:34:16.267 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 12.117ms
+2026-12-13 18:39:23.649 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:39:23.788 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:39:23.873 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:39:24.434 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:39:24.441 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:39:24.452 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:39:24.606 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:39:24.608 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:39:24.609 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:39:56.148 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:39:56.261 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:39:56.355 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:39:56.648 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:39:56.650 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:39:56.658 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:39:56.710 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:39:56.712 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:39:56.713 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:39:57.864 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:39:58.263 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:39:58.272 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:39:58.280 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 401 0 null 417.7749ms
+2026-12-13 18:40:00.408 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:40:00.423 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:40:00.424 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:40:00.426 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 401 0 null 18.2539ms
+2026-12-13 18:40:01.074 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:40:01.082 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:40:01.085 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:40:01.087 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 401 0 null 13.2069ms
+2026-12-13 18:40:01.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:40:01.346 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:40:01.348 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:40:01.350 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 401 0 null 10.6788ms
+2026-12-13 18:40:14.785 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:40:14.791 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:40:14.792 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:40:14.795 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 401 0 null 9.6775ms
+2026-12-13 18:49:56.162 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:49:56.281 +05:30 [INF] Loading proxy data from config.
+2026-12-13 18:49:56.374 +05:30 [INF] API Gateway is starting...
+2026-12-13 18:49:56.651 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 18:49:56.653 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 18:49:56.662 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 18:49:56.718 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:49:56.719 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:49:56.720 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 18:49:57.828 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 18:49:58.178 +05:30 [INF] HTTP GET / responded 404 in 1.0758 ms
+2026-12-13 18:49:58.204 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 383.9342ms
+2026-12-13 18:49:58.231 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404
+2026-12-13 18:50:43.504 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/index.html - null null
+2026-12-13 18:50:43.593 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/index.html - 200 null text/html;charset=utf-8 88.6244ms
+2026-12-13 18:50:43.615 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/swagger-ui.css - null null
+2026-12-13 18:50:43.615 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/index.css - null null
+2026-12-13 18:50:43.615 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/swagger-ui-bundle.js - null null
+2026-12-13 18:50:43.615 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-13 18:50:43.621 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/index.js - null null
+2026-12-13 18:50:43.627 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:50:43.658 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/index.css - 200 152 text/css 43.0408ms
+2026-12-13 18:50:43.633 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/_vs/browserLink - null null
+2026-12-13 18:50:43.724 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/index.js - 200 null application/javascript;charset=utf-8 69.8748ms
+2026-12-13 18:50:43.745 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 117.6412ms
+2026-12-13 18:50:43.745 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/swagger-ui.css - 200 23647 text/css 130.5552ms
+2026-12-13 18:50:43.745 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 129.9789ms
+2026-12-13 18:50:43.747 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 131.2884ms
+2026-12-13 18:50:43.788 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/_vs/browserLink - 200 null text/javascript; charset=UTF-8 154.6181ms
+2026-12-13 18:50:44.045 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - null null
+2026-12-13 18:50:44.056 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.1498ms
+2026-12-13 18:50:44.074 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/swagger/favicon-32x32.png - null null
+2026-12-13 18:50:44.079 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/swagger/favicon-32x32.png - 200 628 image/png 5.2759ms
+2026-12-13 18:51:57.249 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:51:57.309 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:51:57.317 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:51:57.319 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 69.7136ms
+2026-12-13 18:51:57.614 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:51:57.626 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:51:57.628 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:51:57.631 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 16.3343ms
+2026-12-13 18:52:00.056 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:00.071 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:00.072 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:00.074 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 17.6167ms
+2026-12-13 18:52:00.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:00.651 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:00.654 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:00.655 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 10.7856ms
+2026-12-13 18:52:00.844 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:00.850 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:00.852 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:00.854 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 9.5822ms
+2026-12-13 18:52:01.061 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:01.069 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:01.072 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:01.074 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 13.0073ms
+2026-12-13 18:52:01.261 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:01.266 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:01.271 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:01.273 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 12.2152ms
+2026-12-13 18:52:01.461 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:01.468 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:01.472 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:01.474 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 13.2163ms
+2026-12-13 18:52:01.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:01.651 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:01.654 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:01.656 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 10.43ms
+2026-12-13 18:52:01.861 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:01.867 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:01.872 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:01.874 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 12.3257ms
+2026-12-13 18:52:02.056 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:02.062 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:02.064 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:02.065 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 8.9996ms
+2026-12-13 18:52:02.269 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:52:02.277 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:52:02.279 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:52:02.281 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 11.2661ms
+2026-12-13 18:53:31.527 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:53:31.537 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:53:31.539 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:53:31.541 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 13.2744ms
+2026-12-13 18:56:28.427 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:56:28.669 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'K6c076-mcHDvXMGDCVoNZ36FuZAISrSDoc-p9DnkBp0'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-13 18:56:28.688 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'K6c076-mcHDvXMGDCVoNZ36FuZAISrSDoc-p9DnkBp0'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2026-12-13 18:56:28.689 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:56:28.692 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:56:28.693 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 266.3211ms
+2026-12-13 18:57:25.567 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:57:25.589 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:57:25.591 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:57:25.592 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 25.2952ms
+2026-12-13 18:57:26.085 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:57:26.092 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:57:26.094 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:57:26.097 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 11.2126ms
+2026-12-13 18:57:26.277 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:57:26.283 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:57:26.285 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:57:26.287 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 9.923ms
+2026-12-13 18:57:26.479 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:57:26.485 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:57:26.488 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:57:26.489 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 10.5269ms
+2026-12-13 18:57:26.685 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/api/products - null null
+2026-12-13 18:57:26.692 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:57:26.694 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-12-13 18:57:26.696 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/api/products - 401 0 null 10.7126ms
+2026-12-13 19:02:14.354 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 19:02:14.499 +05:30 [INF] Loading proxy data from config.
+2026-12-13 19:02:14.614 +05:30 [INF] API Gateway is starting...
+2026-12-13 19:02:15.025 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-13 19:02:15.027 +05:30 [INF] Now listening on: http://localhost:5001
+2026-12-13 19:02:15.040 +05:30 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-13 19:02:15.125 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 19:02:15.127 +05:30 [INF] Hosting environment: Development
+2026-12-13 19:02:15.129 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ApiGateway
+2026-12-13 19:02:16.376 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7001/ - null null
+2026-12-13 19:02:19.783 +05:30 [INF] HTTP GET / responded 404 in 1.4856 ms
+2026-12-13 19:02:19.862 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7001/ - 404 0 null 3487.5043ms
+2026-12-13 19:02:19.906 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7001/, Response status code: 404

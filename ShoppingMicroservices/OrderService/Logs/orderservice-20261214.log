@@ -1,0 +1,9 @@
+2026-12-14 12:40:22.000 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-14 12:40:22.453 +05:30 [INF] Now listening on: https://localhost:7222
+2026-12-14 12:40:22.501 +05:30 [INF] Now listening on: http://localhost:5015
+2026-12-14 12:40:22.715 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-14 12:40:22.717 +05:30 [INF] Hosting environment: Development
+2026-12-14 12:40:22.719 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\OrderService
+2026-12-14 12:40:23.476 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7222/ - null null
+2026-12-14 12:40:25.061 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7222/ - 404 0 null 1585.962ms
+2026-12-14 12:40:25.081 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7222/, Response status code: 404

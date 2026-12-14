@@ -1,0 +1,237 @@
+2026-12-13 18:06:19.975 +05:30 [INF] ProductService is starting...
+2026-12-13 18:06:20.524 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:06:20.534 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:06:20.697 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:06:20.698 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:06:20.700 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:06:30.437 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger - null null
+2026-12-13 18:06:30.884 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger - 301 0 null 446.0119ms
+2026-12-13 18:06:30.956 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/index.html - null null
+2026-12-13 18:06:31.122 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/index.html - 200 null text/html;charset=utf-8 165.7576ms
+2026-12-13 18:06:31.187 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/swagger-ui.css - null null
+2026-12-13 18:06:31.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/index.css - null null
+2026-12-13 18:06:31.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/swagger-ui-bundle.js - null null
+2026-12-13 18:06:31.239 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/index.css - 200 152 text/css 50.1404ms
+2026-12-13 18:06:31.280 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-13 18:06:31.292 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/swagger-ui.css - 200 23647 text/css 105.1028ms
+2026-12-13 18:06:31.313 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 123.8079ms
+2026-12-13 18:06:31.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/index.js - null null
+2026-12-13 18:06:31.395 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 114.9054ms
+2026-12-13 18:06:31.466 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/index.js - 200 null application/javascript;charset=utf-8 146.0931ms
+2026-12-13 18:06:31.470 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:06:31.488 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:06:31.514 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 44.1143ms
+2026-12-13 18:06:31.654 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 165.9884ms
+2026-12-13 18:06:31.845 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:06:31.861 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.2841ms
+2026-12-13 18:09:38.638 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:09:38.654 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:09:38.680 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:09:39.307 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-12-13 18:09:39.313 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 627.3472ms
+2026-12-13 18:09:39.315 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:09:39.316 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 401 null text/plain; charset=utf-8 678.3846ms
+2026-12-13 18:10:20.691 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:10:20.708 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:10:20.710 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:10:21.424 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-13 18:10:21.439 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 726.0263ms
+2026-12-13 18:10:21.441 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:10:21.442 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 751.2075ms
+2026-12-13 18:10:59.882 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-13 18:10:59.925 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:10:59.936 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found. The default schemes can be set using either AddAuthentication(string defaultScheme) or AddAuthentication(Action<AuthenticationOptions> configureOptions).
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.ChallengeAsync(HttpContext context, String scheme, AuthenticationProperties properties)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-12-13 18:10:59.959 +05:30 [INF] Executing endpoint '/error'
+2026-12-13 18:10:59.987 +05:30 [INF] Setting HTTP status code 500.
+2026-12-13 18:11:00.001 +05:30 [INF] Writing value of type 'ProblemDetails' as Json.
+2026-12-13 18:11:00.015 +05:30 [INF] Executed endpoint '/error'
+2026-12-13 18:11:00.017 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 500 null application/problem+json 136.4336ms
+2026-12-13 18:13:01.790 +05:30 [INF] ProductService is starting...
+2026-12-13 18:13:02.217 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:13:02.222 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:13:02.405 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:13:02.407 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:13:02.409 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:13:03.175 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:13:03.175 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:13:03.226 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 60.2652ms
+2026-12-13 18:13:03.318 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 154.5359ms
+2026-12-13 18:13:03.681 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:13:03.776 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 94.9454ms
+2026-12-13 18:13:37.129 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:13:37.156 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:13:37.176 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:13:38.449 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-13 18:13:38.462 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 1279.8428ms
+2026-12-13 18:13:38.463 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:13:38.464 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 1335.6785ms
+2026-12-13 18:14:04.337 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-13 18:14:04.358 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:14:04.364 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found. The default schemes can be set using either AddAuthentication(string defaultScheme) or AddAuthentication(Action<AuthenticationOptions> configureOptions).
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.ChallengeAsync(HttpContext context, String scheme, AuthenticationProperties properties)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-12-13 18:14:04.385 +05:30 [INF] Executing endpoint '/error'
+2026-12-13 18:14:04.399 +05:30 [INF] Setting HTTP status code 500.
+2026-12-13 18:14:04.409 +05:30 [INF] Writing value of type 'ProblemDetails' as Json.
+2026-12-13 18:14:04.418 +05:30 [INF] Executed endpoint '/error'
+2026-12-13 18:14:04.420 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 500 null application/problem+json 82.9151ms
+2026-12-13 18:15:55.500 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-13 18:15:55.515 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:15:55.519 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found. The default schemes can be set using either AddAuthentication(string defaultScheme) or AddAuthentication(Action<AuthenticationOptions> configureOptions).
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.ChallengeAsync(HttpContext context, String scheme, AuthenticationProperties properties)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-12-13 18:15:55.526 +05:30 [INF] Executing endpoint '/error'
+2026-12-13 18:15:55.528 +05:30 [INF] Setting HTTP status code 500.
+2026-12-13 18:15:55.530 +05:30 [INF] Writing value of type 'ProblemDetails' as Json.
+2026-12-13 18:15:55.533 +05:30 [INF] Executed endpoint '/error'
+2026-12-13 18:15:55.534 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 500 null application/problem+json 34.2451ms
+2026-12-13 18:16:50.051 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-13 18:16:50.085 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-13 18:16:50.097 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No authenticationScheme was specified, and there was no DefaultChallengeScheme found. The default schemes can be set using either AddAuthentication(string defaultScheme) or AddAuthentication(Action<AuthenticationOptions> configureOptions).
+   at Microsoft.AspNetCore.Authentication.AuthenticationService.ChallengeAsync(HttpContext context, String scheme, AuthenticationProperties properties)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-12-13 18:16:50.101 +05:30 [INF] Executing endpoint '/error'
+2026-12-13 18:16:50.102 +05:30 [INF] Setting HTTP status code 500.
+2026-12-13 18:16:50.104 +05:30 [INF] Writing value of type 'ProblemDetails' as Json.
+2026-12-13 18:16:50.105 +05:30 [INF] Executed endpoint '/error'
+2026-12-13 18:16:50.145 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 500 null application/problem+json 93.4528ms
+2026-12-13 18:21:30.033 +05:30 [INF] ProductService is starting...
+2026-12-13 18:21:30.135 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:21:30.519 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:21:30.522 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:21:30.679 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:21:30.708 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:21:30.758 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:21:31.316 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:21:31.316 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:21:31.363 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 52.9809ms
+2026-12-13 18:21:31.430 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 120.5583ms
+2026-12-13 18:21:31.521 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:21:33.120 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1598.8146ms
+2026-12-13 18:21:56.685 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:21:56.721 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:21:56.744 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:21:57.020 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-13 18:21:57.032 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 283.2482ms
+2026-12-13 18:21:57.034 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:21:57.035 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 350.7722ms
+2026-12-13 18:22:20.520 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-13 18:22:20.621 +05:30 [INF] Executing endpoint 'ProductService.Controllers.ProductController.GetProducts (ProductService)'
+2026-12-13 18:22:20.630 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProducts() on controller ProductService.Controllers.ProductController (ProductService).
+2026-12-13 18:22:21.332 +05:30 [INF] Fetching all products
+2026-12-13 18:22:23.273 +05:30 [INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[Category], [p].[CreatedDate], [p].[Description], [p].[IsActive], [p].[Name], [p].[Price], [p].[StockQuantity]
+FROM [Products] AS [p]
+2026-12-13 18:22:23.370 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[ProductService.Models.Product, ProductService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ProductService.DTOs.ProductResponseDto, ProductService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-13 18:22:23.382 +05:30 [INF] Executed action ProductService.Controllers.ProductController.GetProducts (ProductService) in 2749.7003ms
+2026-12-13 18:22:23.385 +05:30 [INF] Executed endpoint 'ProductService.Controllers.ProductController.GetProducts (ProductService)'
+2026-12-13 18:22:23.394 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 200 null application/json; charset=utf-8 2895.7323ms
+2026-12-13 18:33:34.999 +05:30 [INF] ProductService is starting...
+2026-12-13 18:33:35.203 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:33:35.979 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:33:35.983 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:33:36.152 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:33:36.153 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:33:36.155 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:33:37.852 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:33:37.852 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:33:37.966 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 122.7889ms
+2026-12-13 18:33:38.009 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 167.171ms
+2026-12-13 18:33:38.109 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:33:39.587 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 1478.3656ms
+2026-12-13 18:35:45.563 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:35:45.593 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:35:45.613 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:35:45.904 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-13 18:35:45.919 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 300.6048ms
+2026-12-13 18:35:45.920 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:35:45.922 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 359.4177ms
+2026-12-13 18:39:22.842 +05:30 [INF] ProductService is starting...
+2026-12-13 18:39:22.981 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:39:23.391 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:39:23.393 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:39:23.553 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:39:23.558 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:39:23.560 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:39:24.420 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:39:24.423 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:39:24.514 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 104.3999ms
+2026-12-13 18:39:24.585 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 174.1715ms
+2026-12-13 18:39:24.684 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:39:24.896 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 212.755ms
+2026-12-13 18:39:56.014 +05:30 [INF] ProductService is starting...
+2026-12-13 18:39:56.132 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:39:56.510 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:39:56.511 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:39:56.816 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:39:56.817 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:39:56.818 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:39:58.102 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:39:58.102 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:39:58.164 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 69.9689ms
+2026-12-13 18:39:58.244 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.5603ms
+2026-12-13 18:39:58.367 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:39:58.569 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 202.2538ms
+2026-12-13 18:49:55.977 +05:30 [INF] ProductService is starting...
+2026-12-13 18:49:56.095 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 18:49:56.463 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 18:49:56.465 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 18:49:56.590 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 18:49:56.592 +05:30 [INF] Hosting environment: Development
+2026-12-13 18:49:56.593 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 18:49:57.264 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 18:49:57.264 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 18:49:57.309 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 56.4323ms
+2026-12-13 18:49:57.361 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 110.3278ms
+2026-12-13 18:49:57.791 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 18:49:57.999 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 207.7222ms
+2026-12-13 18:54:46.094 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-13 18:54:46.131 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:54:46.152 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-13 18:54:46.243 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-13 18:54:46.256 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 98.5079ms
+2026-12-13 18:54:46.257 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-13 18:54:46.259 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 165.0677ms
+2026-12-13 19:02:16.334 +05:30 [INF] ProductService is starting...
+2026-12-13 19:02:16.478 +05:30 [INF] User profile is available. Using 'C:\Users\PC\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-13 19:02:17.685 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-13 19:02:17.731 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-13 19:02:18.080 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-13 19:02:18.210 +05:30 [INF] Hosting environment: Development
+2026-12-13 19:02:18.217 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-13 19:02:18.555 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-13 19:02:18.555 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-13 19:02:18.729 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 182.3057ms
+2026-12-13 19:02:18.816 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 271.6486ms
+2026-12-13 19:02:18.908 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-13 19:02:21.173 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2264.3196ms

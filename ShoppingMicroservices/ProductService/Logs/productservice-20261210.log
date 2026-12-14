@@ -1,0 +1,94 @@
+2026-12-10 09:28:36.997 +05:30 [INF] ProductService is starting...
+2026-12-10 09:28:37.651 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-10 09:28:37.656 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-10 09:28:37.804 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 09:28:37.806 +05:30 [INF] Hosting environment: Development
+2026-12-10 09:28:37.807 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-10 09:28:38.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-10 09:28:38.340 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 09:28:38.396 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 62.962ms
+2026-12-10 09:28:38.445 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 114.7431ms
+2026-12-10 09:28:38.503 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-10 09:28:38.550 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 47.1241ms
+2026-12-10 09:28:42.559 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/api/products - null null
+2026-12-10 09:28:42.666 +05:30 [INF] Executing endpoint 'ProductService.Controllers.ProductController.GetProducts (ProductService)'
+2026-12-10 09:28:42.688 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetProducts() on controller ProductService.Controllers.ProductController (ProductService).
+2026-12-10 09:28:43.168 +05:30 [INF] Fetching all products
+2026-12-10 09:28:43.755 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-12-10 09:28:45.302 +05:30 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[Category], [p].[CreatedDate], [p].[Description], [p].[IsActive], [p].[Name], [p].[Price], [p].[StockQuantity]
+FROM [Products] AS [p]
+2026-12-10 09:28:45.418 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[ProductService.Models.Product, ProductService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ProductService.DTOs.ProductResponseDto, ProductService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-10 09:28:45.448 +05:30 [INF] Executed action ProductService.Controllers.ProductController.GetProducts (ProductService) in 2753.2593ms
+2026-12-10 09:28:45.451 +05:30 [INF] Executed endpoint 'ProductService.Controllers.ProductController.GetProducts (ProductService)'
+2026-12-10 09:28:45.468 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/api/products - 200 null application/json; charset=utf-8 2908.1602ms
+2026-12-10 09:28:45.530 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/favicon.ico - null null
+2026-12-10 09:28:45.544 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/favicon.ico - 404 0 null 14.0252ms
+2026-12-10 09:28:45.552 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7174/favicon.ico, Response status code: 404
+2026-12-10 09:33:05.462 +05:30 [INF] ProductService is starting...
+2026-12-10 09:33:06.124 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-10 09:33:06.130 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-10 09:33:06.501 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 09:33:06.502 +05:30 [INF] Hosting environment: Development
+2026-12-10 09:33:06.504 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-10 09:33:07.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-10 09:33:07.217 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 09:33:07.305 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 95.9678ms
+2026-12-10 09:33:07.366 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 158.87ms
+2026-12-10 09:33:07.435 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-10 09:33:07.511 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 76.8932ms
+2026-12-10 09:53:43.322 +05:30 [INF] ProductService is starting...
+2026-12-10 09:53:43.734 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-10 09:53:43.738 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-10 09:53:43.852 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 09:53:43.854 +05:30 [INF] Hosting environment: Development
+2026-12-10 09:53:43.856 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-10 09:53:45.024 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 09:53:45.025 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-10 09:53:45.094 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 76.209ms
+2026-12-10 09:53:45.153 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 139.3068ms
+2026-12-10 09:53:45.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-10 09:53:45.274 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 60.0773ms
+2026-12-10 09:54:15.442 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-10 09:54:15.468 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:54:15.490 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-10 09:54:16.750 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-10 09:54:16.762 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 1266.995ms
+2026-12-10 09:54:16.764 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:54:16.765 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 1323.0315ms
+2026-12-10 09:54:33.811 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 53
+2026-12-10 09:54:33.817 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:54:33.819 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-10 09:54:33.825 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-12-10 09:54:33.827 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 5.8174ms
+2026-12-10 09:54:33.829 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:54:33.830 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 401 null text/plain; charset=utf-8 19.6584ms
+2026-12-10 09:57:19.242 +05:30 [INF] ProductService is starting...
+2026-12-10 09:57:19.579 +05:30 [INF] Now listening on: https://localhost:7174
+2026-12-10 09:57:19.584 +05:30 [INF] Now listening on: http://localhost:5123
+2026-12-10 09:57:19.720 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-10 09:57:19.722 +05:30 [INF] Hosting environment: Development
+2026-12-10 09:57:19.724 +05:30 [INF] Content root path: D:\Projects\ShoppingMicroservices\ShoppingMicroservices\ProductService
+2026-12-10 09:57:20.184 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_vs/browserLink - null null
+2026-12-10 09:57:20.184 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-10 09:57:20.269 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 90.3288ms
+2026-12-10 09:57:20.323 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/_vs/browserLink - 200 null text/javascript; charset=UTF-8 150.5239ms
+2026-12-10 09:57:20.613 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - null null
+2026-12-10 09:57:20.689 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 76.4431ms
+2026-12-10 09:57:54.608 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7174/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-12-10 09:57:54.638 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7174/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 29.795ms
+2026-12-10 09:57:54.645 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7174/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-12-10 09:58:16.743 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-10 09:58:16.759 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:58:16.780 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-10 09:58:17.416 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'System.String'.
+2026-12-10 09:58:17.423 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 636.0815ms
+2026-12-10 09:58:17.425 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:58:17.426 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 401 null text/plain; charset=utf-8 683.4732ms
+2026-12-10 09:58:46.341 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7174/api/Auth/login - application/json 52
+2026-12-10 09:58:46.355 +05:30 [INF] Executing endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:58:46.357 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(ProductService.DTOs.LoginRequestDto) on controller ProductService.Controllers.AuthController (ProductService).
+2026-12-10 09:58:46.974 +05:30 [INF] Executing OkObjectResult, writing value of type 'ProductService.DTOs.LoginResponseDto'.
+2026-12-10 09:58:46.983 +05:30 [INF] Executed action ProductService.Controllers.AuthController.Login (ProductService) in 622.6069ms
+2026-12-10 09:58:46.985 +05:30 [INF] Executed endpoint 'ProductService.Controllers.AuthController.Login (ProductService)'
+2026-12-10 09:58:46.986 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7174/api/Auth/login - 200 null application/json; charset=utf-8 678.1396ms
